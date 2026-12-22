@@ -1,1 +1,15 @@
-/* Add CSS Styling */
+.avatar{
+    width: 100%;
+    max-width: 300px;
+}
+
+.proportioned{
+    width: 100%;
+    max-width: 300px;
+
+}
+
+.distorted {
+    width: 200px;
+    height: 400px;
+}
